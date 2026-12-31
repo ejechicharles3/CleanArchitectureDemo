@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/Tests/">
+    <Project Path="CleanArchitectureDemo.Tests/CleanArchitectureDemo.Tests.csproj" Id="19b1a9a2-9d78-4de4-9a3f-5d84a04b12a2" />
+  </Folder>
+  <Project Path="src/CleanArchitectureDemo.API/CleanArchitectureDemo.API.csproj" Id="c66bcbc6-4807-48d2-8c0d-8aec61311924" />
+  <Project Path="src/CleanArchitectureDemo.Application/CleanArchitectureDemo.Application.csproj" Id="8faec808-8fc9-4175-bef7-3aa7c1dfea3c" />
+  <Project Path="src/CleanArchitectureDemo.Domain/CleanArchitectureDemo.Domain.csproj" Id="85ba6d17-2c8a-432e-a4f0-a475cd4a240a" />
+  <Project Path="src/CleanArchitectureDemo.Infrastructure/CleanArchitectureDemo.Infrastructure.csproj" Id="180c14d5-789d-4dcb-b7c9-d23de6fa4223" />
+  <Project Path="src/CleanArchitectureDemo.Shared/CleanArchitectureDemo.Shared.csproj" Id="475aec5e-0ebc-463b-94b0-7d1771616637" />
+</Solution>
