@@ -12,8 +12,9 @@ public class Repository<TEntity> : IRepository<TEntity> where TEntity : class
         Context = context;
     }
 
-    public async Task<TEntity> GetAsync(int id) => await Context.Set<TEntity>().FindAsync(id);
-    public async Task<TEntity> GetAsync(Guid id) => await Context.Set<TEntity>().FindAsync(id);
+    public async Task<TEntity?> GetAsync(int id) => await Context.Set<TEntity>().FindAsync(id);
+
+    public async Task<TEntity?> GetAsync(Guid id) => await Context.Set<TEntity>().FindAsync(id);
     public async Task<IEnumerable<TEntity>> GetAllAsync() => await Context.Set<TEntity>().ToListAsync();
 
 
